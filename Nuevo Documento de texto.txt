@@ -1,0 +1,11 @@
+Aprender a consumir una API externa en Next.js para mostrar información real en la aplicación, utilizando rutas dinámicas para ver el detalle de cada producto.
+Además, practicarás el uso de Tailwind CSS para crear interfaces atractivas.
+
+👨‍🏫 INSTRUCCIONES
+
+1. Usa tu proyecto existente de Next.js
+2. Crea la ruta https://localhost:3000/products
+3. Muestra la información listada en este endpoint https://fakestoreapi.com/products. Debes visualizar la información en formato de cartas, mostrando la imagen y el nombre del producto, junto con un botón que diga "Ver más", el cual nos permitirá ver información mas detallada del producto
+4. Muestra la información de cada uno de los productos utilizando el endpoint https://fakestoreapi.com/products/1 (donde 1 es el id de cada producto), para acceder a esta descripción en tu aplicación deberás acceder con la ruta http://localhost:3000/products/[id]
+5.Prueba que todo tu código funcione correctamente.
+6. Sube tu código a Github, comparte la liga del repositorio y un par de imágenes con la ejecución del mismo.
